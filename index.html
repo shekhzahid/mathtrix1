@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bubble Number Cannon</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="topbar" aria-label="Game status">
+        <div>
+          <span class="label">Target</span>
+          <strong id="targetType">Even</strong>
+        </div>
+        <div>
+          <span class="label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <span class="label">Streak</span>
+          <strong id="streak">0</strong>
+        </div>
+        <div>
+          <span class="label">Hearts</span>
+          <strong id="hearts">3</strong>
+        </div>
+      </section>
+
+      <section class="stage-wrap" aria-label="Odd and even bubble cannon game">
+        <canvas id="gameCanvas" width="960" height="620"></canvas>
+        <div class="overlay" id="overlay">
+          <h1>Bubble Number Cannon</h1>
+          <p>Hit the bubbles that match the target.</p>
+          <button id="startButton" type="button">Start Game</button>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Game controls">
+        <button id="restartButton" type="button">Restart</button>
+        <button id="soundButton" type="button" aria-pressed="true">Sound On</button>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
